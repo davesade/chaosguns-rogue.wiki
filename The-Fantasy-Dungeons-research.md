@@ -1,0 +1,1 @@
+This page contains notes about Fantasy Dungeon (https://github.com/tapio/7drl-2016) - a game built on top of the rot.js. We want to find good parts of code of this game and use them in the Chaos guns.
